@@ -1,6 +1,6 @@
-                                                         **PIGGY**
-                                                 (The Replica of SWIGGY) <br/>
-                                     PIGGY is an online Food delivery ordering system. <br/>
+             **PIGGY**
+        (The Replica of SWIGGY) <br/>
+       PIGGY is an online Food delivery ordering system. <br/>
 
 ***
 
