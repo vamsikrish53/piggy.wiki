@@ -5,8 +5,7 @@
 * He provided with an option to make his Restaurant Online / Offline for food delivery.
 * He should be provided with orders features when any customer order from this restaurant that order details (Order id, Order items)
 
-# Restaurants Technica
-l Doc
+# Restaurants Technical Doc
 * 
 * 
 * 
