@@ -29,5 +29,6 @@
 ##Verifying an User
 ###Verifying an standard user
 * On clicking the verify user link from their respective mails, do a post call to make the user status **ACTIVE**
+*
 ###Verifying an Restaurant user
 ###Verifying an Delivery Boy user
